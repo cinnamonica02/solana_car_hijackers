@@ -1,0 +1,19 @@
+[package]
+name = "vehicle_history"
+version = "0.1.0"
+description = "Vehicle History Registry on Solana"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "vehicle_history"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.30.1"
